@@ -734,11 +734,51 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/13000-emergency-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-emergency-apis-for-agents-by-agentpopulation",
+   "title": "Emergency services API endpoints",
+   "endpoints": 13446,
+   "services": 2601
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/13000-agriculture-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-agriculture-apis-for-agents-by-agentpopulation",
+   "title": "Agriculture API endpoints",
+   "endpoints": 13240,
+   "services": 2094
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/12000-sidewalks-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/12000-sidewalks-apis-for-agents-by-agentpopulation",
+   "title": "Sidewalks and footpaths API endpoints",
+   "endpoints": 12903,
+   "services": 2655
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/12000-bridges-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/12000-bridges-apis-for-agents-by-agentpopulation",
    "title": "Bridges and culverts API endpoints",
    "endpoints": 12896,
    "services": 2932
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/12000-food-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/12000-food-apis-for-agents-by-agentpopulation",
+   "title": "Food API endpoints",
+   "endpoints": 12593,
+   "services": 1847
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/12000-elections-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/12000-elections-apis-for-agents-by-agentpopulation",
+   "title": "Elections and voting API endpoints",
+   "endpoints": 12411,
+   "services": 1925
   },
   {
    "group": "topics",
