@@ -166,6 +166,30 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/5300-mexico-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5300-mexico-apis-for-agents-by-agentpopulation",
+   "title": "Mexico API endpoints",
+   "endpoints": 5388,
+   "services": 75
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/5200-india-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5200-india-apis-for-agents-by-agentpopulation",
+   "title": "India API endpoints",
+   "endpoints": 5212,
+   "services": 60
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/5000-china-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5000-china-apis-for-agents-by-agentpopulation",
+   "title": "China API endpoints",
+   "endpoints": 5057,
+   "services": 4
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/4900-hungary-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4900-hungary-apis-for-agents-by-agentpopulation",
    "title": "Hungary API endpoints",
