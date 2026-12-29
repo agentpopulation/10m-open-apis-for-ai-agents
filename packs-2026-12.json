@@ -38,6 +38,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/84000-norway-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/84000-norway-apis-for-agents-by-agentpopulation",
+   "title": "Norway API endpoints",
+   "endpoints": 84897,
+   "services": 190
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/78000-germany-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/78000-germany-apis-for-agents-by-agentpopulation",
    "title": "Germany API endpoints",
@@ -203,6 +211,30 @@
    "title": "Israel API endpoints",
    "endpoints": 11575,
    "services": 88
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/8500-costa-rica-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8500-costa-rica-apis-for-agents-by-agentpopulation",
+   "title": "Costa Rica API endpoints",
+   "endpoints": 8570,
+   "services": 58
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/8400-estonia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8400-estonia-apis-for-agents-by-agentpopulation",
+   "title": "Estonia API endpoints",
+   "endpoints": 8430,
+   "services": 44
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/8200-taiwan-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8200-taiwan-apis-for-agents-by-agentpopulation",
+   "title": "Taiwan API endpoints",
+   "endpoints": 8296,
+   "services": 66
   },
   {
    "group": "countries",
