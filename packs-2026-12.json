@@ -734,11 +734,67 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/14000-business-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/14000-business-apis-for-agents-by-agentpopulation",
+   "title": "Business API endpoints",
+   "endpoints": 14895,
+   "services": 2791
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/14000-addresses-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/14000-addresses-apis-for-agents-by-agentpopulation",
+   "title": "Address points API endpoints",
+   "endpoints": 14046,
+   "services": 3420
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/13000-forest-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-forest-apis-for-agents-by-agentpopulation",
+   "title": "Forest API endpoints",
+   "endpoints": 13703,
+   "services": 2296
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/13000-neighborhoods-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-neighborhoods-apis-for-agents-by-agentpopulation",
+   "title": "Neighbourhoods API endpoints",
+   "endpoints": 13690,
+   "services": 2167
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/13000-emergency-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/13000-emergency-apis-for-agents-by-agentpopulation",
    "title": "Emergency services API endpoints",
    "endpoints": 13446,
    "services": 2601
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/13000-hospitals-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-hospitals-apis-for-agents-by-agentpopulation",
+   "title": "Hospitals and clinics API endpoints",
+   "endpoints": 13442,
+   "services": 2033
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/13000-parking-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-parking-apis-for-agents-by-agentpopulation",
+   "title": "Parking API endpoints",
+   "endpoints": 13266,
+   "services": 2772
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/13000-wetlands-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-wetlands-apis-for-agents-by-agentpopulation",
+   "title": "Wetlands API endpoints",
+   "endpoints": 13258,
+   "services": 2721
   },
   {
    "group": "topics",
