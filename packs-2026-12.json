@@ -214,6 +214,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/8900-lithuania-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8900-lithuania-apis-for-agents-by-agentpopulation",
+   "title": "Lithuania API endpoints",
+   "endpoints": 8978,
+   "services": 70
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/8500-costa-rica-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/8500-costa-rica-apis-for-agents-by-agentpopulation",
    "title": "Costa Rica API endpoints",
@@ -502,6 +510,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/920-venezuela-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/920-venezuela-apis-for-agents-by-agentpopulation",
+   "title": "Venezuela API endpoints",
+   "endpoints": 923,
+   "services": 23
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/790-greenland-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/790-greenland-apis-for-agents-by-agentpopulation",
    "title": "Greenland API endpoints",
@@ -686,6 +702,22 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/93-tunisia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/93-tunisia-apis-for-agents-by-agentpopulation",
+   "title": "Tunisia API endpoints",
+   "endpoints": 93,
+   "services": 2
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/90-honduras-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/90-honduras-apis-for-agents-by-agentpopulation",
+   "title": "Honduras API endpoints",
+   "endpoints": 90,
+   "services": 4
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/50-paraguay-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/50-paraguay-apis-for-agents-by-agentpopulation",
    "title": "Paraguay API endpoints",
@@ -723,6 +755,14 @@
    "title": "New Caledonia API endpoints",
    "endpoints": 17,
    "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/9-mali-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9-mali-apis-for-agents-by-agentpopulation",
+   "title": "Mali API endpoints",
+   "endpoints": 9,
+   "services": 2
   },
   {
    "group": "countries",
