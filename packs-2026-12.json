@@ -182,6 +182,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/6300-belgium-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6300-belgium-apis-for-agents-by-agentpopulation",
+   "title": "Belgium API endpoints",
+   "endpoints": 6388,
+   "services": 85
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/6000-latvia-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/6000-latvia-apis-for-agents-by-agentpopulation",
    "title": "Latvia API endpoints",
@@ -419,6 +427,14 @@
    "title": "Cambodia API endpoints",
    "endpoints": 1076,
    "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/640-iceland-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/640-iceland-apis-for-agents-by-agentpopulation",
+   "title": "Iceland API endpoints",
+   "endpoints": 641,
+   "services": 14
   },
   {
    "group": "countries",
