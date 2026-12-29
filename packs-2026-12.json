@@ -742,11 +742,35 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/14000-oil-gas-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/14000-oil-gas-apis-for-agents-by-agentpopulation",
+   "title": "Oil and gas API endpoints",
+   "endpoints": 14401,
+   "services": 2620
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/14000-protected-areas-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/14000-protected-areas-apis-for-agents-by-agentpopulation",
+   "title": "Protected areas API endpoints",
+   "endpoints": 14329,
+   "services": 3139
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/14000-addresses-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/14000-addresses-apis-for-agents-by-agentpopulation",
    "title": "Address points API endpoints",
    "endpoints": 14046,
    "services": 3420
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/14000-groundwater-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/14000-groundwater-apis-for-agents-by-agentpopulation",
+   "title": "Groundwater and wells API endpoints",
+   "endpoints": 14019,
+   "services": 2497
   },
   {
    "group": "topics",
