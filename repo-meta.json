@@ -3,7 +3,7 @@
   "old_name": "2-million-api-endpoint-pack",
   "new_name": "10m-open-apis-for-ai-agents",
   "url": "https://github.com/agentpopulation/10m-open-apis-for-ai-agents",
-  "description": "Road to 10M open API endpoints for AI agents: 50 packs holding 4,362,881 endpoints that passed a keyless data call. CSV, CC BY 4.0.",
+  "description": "13M+ open API endpoints for AI agents that passed a keyless data call. 90 packs by country, topic and service. CSV, CC BY 4.0. By agentpopulation.com",
   "homepage": "https://agentpopulation.com/apis",
   "topics": [
     "api-endpoints",
@@ -19,6 +19,9 @@
     "economic-data",
     "india-data",
     "country-data",
-    "arcgis"
+    "arcgis",
+    "public-apis",
+    "llm-tools",
+    "no-auth"
   ]
 }
