@@ -38,6 +38,54 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/42000-australia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/42000-australia-apis-for-agents-by-agentpopulation",
+   "title": "Australia API endpoints",
+   "endpoints": 42982,
+   "services": 332
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/32000-italy-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/32000-italy-apis-for-agents-by-agentpopulation",
+   "title": "Italy API endpoints",
+   "endpoints": 32795,
+   "services": 164
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/32000-japan-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/32000-japan-apis-for-agents-by-agentpopulation",
+   "title": "Japan API endpoints",
+   "endpoints": 32659,
+   "services": 274
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/31000-czechia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/31000-czechia-apis-for-agents-by-agentpopulation",
+   "title": "Czechia API endpoints",
+   "endpoints": 31519,
+   "services": 122
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/27000-sweden-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/27000-sweden-apis-for-agents-by-agentpopulation",
+   "title": "Sweden API endpoints",
+   "endpoints": 27740,
+   "services": 147
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/21000-new-zealand-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/21000-new-zealand-apis-for-agents-by-agentpopulation",
+   "title": "New Zealand API endpoints",
+   "endpoints": 21259,
+   "services": 197
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/19000-chile-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/19000-chile-apis-for-agents-by-agentpopulation",
    "title": "Chile API endpoints",
@@ -115,6 +163,78 @@
    "title": "Israel API endpoints",
    "endpoints": 11575,
    "services": 88
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/3400-suriname-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3400-suriname-apis-for-agents-by-agentpopulation",
+   "title": "Suriname API endpoints",
+   "endpoints": 3413,
+   "services": 13
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/3300-t-rkiye-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3300-t-rkiye-apis-for-agents-by-agentpopulation",
+   "title": "Türkiye API endpoints",
+   "endpoints": 3333,
+   "services": 22
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/3200-el-salvador-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3200-el-salvador-apis-for-agents-by-agentpopulation",
+   "title": "El Salvador API endpoints",
+   "endpoints": 3207,
+   "services": 25
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/2600-argentina-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2600-argentina-apis-for-agents-by-agentpopulation",
+   "title": "Argentina API endpoints",
+   "endpoints": 2601,
+   "services": 33
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/2100-north-macedonia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2100-north-macedonia-apis-for-agents-by-agentpopulation",
+   "title": "North Macedonia API endpoints",
+   "endpoints": 2158,
+   "services": 3
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/2100-malaysia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2100-malaysia-apis-for-agents-by-agentpopulation",
+   "title": "Malaysia API endpoints",
+   "endpoints": 2133,
+   "services": 30
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/2100-austria-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2100-austria-apis-for-agents-by-agentpopulation",
+   "title": "Austria API endpoints",
+   "endpoints": 2120,
+   "services": 50
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/2000-egypt-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2000-egypt-apis-for-agents-by-agentpopulation",
+   "title": "Egypt API endpoints",
+   "endpoints": 2048,
+   "services": 20
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/2000-romania-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2000-romania-apis-for-agents-by-agentpopulation",
+   "title": "Romania API endpoints",
+   "endpoints": 2011,
+   "services": 35
   },
   {
    "group": "countries",
@@ -206,6 +326,62 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/430-land-islands-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/430-land-islands-apis-for-agents-by-agentpopulation",
+   "title": "Åland Islands API endpoints",
+   "endpoints": 432,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/360-zambia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/360-zambia-apis-for-agents-by-agentpopulation",
+   "title": "Zambia API endpoints",
+   "endpoints": 365,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/320-brunei-darussalam-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/320-brunei-darussalam-apis-for-agents-by-agentpopulation",
+   "title": "Brunei Darussalam API endpoints",
+   "endpoints": 323,
+   "services": 5
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/310-bangladesh-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/310-bangladesh-apis-for-agents-by-agentpopulation",
+   "title": "Bangladesh API endpoints",
+   "endpoints": 313,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/270-united-arab-emirates-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/270-united-arab-emirates-apis-for-agents-by-agentpopulation",
+   "title": "United Arab Emirates API endpoints",
+   "endpoints": 270,
+   "services": 17
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/230-oman-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/230-oman-apis-for-agents-by-agentpopulation",
+   "title": "Oman API endpoints",
+   "endpoints": 237,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/220-malta-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/220-malta-apis-for-agents-by-agentpopulation",
+   "title": "Malta API endpoints",
+   "endpoints": 224,
+   "services": 5
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/200-macao-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/200-macao-apis-for-agents-by-agentpopulation",
    "title": "Macao API endpoints",
@@ -278,6 +454,22 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/27-laos-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/27-laos-apis-for-agents-by-agentpopulation",
+   "title": "Laos API endpoints",
+   "endpoints": 27,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/25-namibia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/25-namibia-apis-for-agents-by-agentpopulation",
+   "title": "Namibia API endpoints",
+   "endpoints": 25,
+   "services": 1
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/18-albania-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/18-albania-apis-for-agents-by-agentpopulation",
    "title": "Albania API endpoints",
@@ -290,6 +482,54 @@
    "url": "https://github.com/agentpopulation/17-new-caledonia-apis-for-agents-by-agentpopulation",
    "title": "New Caledonia API endpoints",
    "endpoints": 17,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4-ecuador-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4-ecuador-apis-for-agents-by-agentpopulation",
+   "title": "Ecuador API endpoints",
+   "endpoints": 4,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4-dominican-republic-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4-dominican-republic-apis-for-agents-by-agentpopulation",
+   "title": "Dominican Republic API endpoints",
+   "endpoints": 4,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4-sierra-leone-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4-sierra-leone-apis-for-agents-by-agentpopulation",
+   "title": "Sierra Leone API endpoints",
+   "endpoints": 4,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4-guinea-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4-guinea-apis-for-agents-by-agentpopulation",
+   "title": "Guinea API endpoints",
+   "endpoints": 4,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4-comoros-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4-comoros-apis-for-agents-by-agentpopulation",
+   "title": "Comoros API endpoints",
+   "endpoints": 4,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/3-ethiopia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3-ethiopia-apis-for-agents-by-agentpopulation",
+   "title": "Ethiopia API endpoints",
+   "endpoints": 3,
    "services": 1
   },
   {
