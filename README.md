@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="AgentPopulation: 13M+ open API endpoints for AI agents that passed a keyless data call. 158 packs. agentpopulation.com."></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="AgentPopulation: 13M+ open API endpoints for AI agents that passed a keyless data call. 138 packs. agentpopulation.com."></p>
 
 **13M+ open API endpoints that passed a keyless API call.** The 10 million target is reached.
 
@@ -8,13 +8,13 @@
 
 Progress to the 10M target: `████████████████████` reached
 
-**158 packs:** the first 50 hold **4,362,881** endpoints, each counted once across packs. The 108 new packs (108 countries) are cut from the December 2026 run: 203 more packs from the same run (more countries, topics and services) are being published now.
+**138 packs:** the first 50 hold **4,362,881** endpoints, each counted once across packs. The 88 new packs (88 countries) are cut from the December 2026 run: 223 more packs from the same run (more countries, topics and services) are being published now.
 
 The largest public GitHub collection of keyless API endpoint addresses that passed a data call that we could find.
 
 > ⭐ **If these packs save you time, please star this repository.** Stars are how other builders find it. Watching the repository tells you when new packs land.
 
-<p align="center"><img src="https://img.shields.io/badge/packs-158-EA580C" alt="packs: 158"> <img src="https://img.shields.io/badge/passed%20a%20keyless%20call-13M%2B-16A34A" alt="passed a keyless call: 13M+"> <img src="https://img.shields.io/badge/countries-108-6366F1" alt="countries: 108"> <img src="https://img.shields.io/badge/licence-CC%20BY%204.0-0284C7" alt="licence: CC BY 4.0"> <a href="https://github.com/agentpopulation/10m-open-apis-for-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/agentpopulation/10m-open-apis-for-ai-agents?style=social" alt="GitHub stars"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/packs-138-EA580C" alt="packs: 138"> <img src="https://img.shields.io/badge/passed%20a%20keyless%20call-13M%2B-16A34A" alt="passed a keyless call: 13M+"> <img src="https://img.shields.io/badge/countries-88-6366F1" alt="countries: 88"> <img src="https://img.shields.io/badge/licence-CC%20BY%204.0-0284C7" alt="licence: CC BY 4.0"> <a href="https://github.com/agentpopulation/10m-open-apis-for-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/agentpopulation/10m-open-apis-for-ai-agents?style=social" alt="GitHub stars"></a></p>
 
 <p align="center">Compiled by <a href="https://agentpopulation.com">AgentPopulation</a> with <a href="https://github.com/agentpopulation/apdesk">AP Desk</a> · <a href="https://x.com/agentpopulation">@agentpopulation</a></p>
 
@@ -30,12 +30,12 @@ Public API endpoints that answered a keyless GET with a data body, published pac
 
 **What is an API endpoint?** An API endpoint is one web address that a program can ask for data, for example the latest reading at one weather station. A single service, such as a national weather agency, can have thousands of endpoints: one per station, city or dataset. These packs count endpoints, not separate services.
 
-## New: 108 packs from the December 2026 run
+## New: 88 packs from the December 2026 run
 
 Each pack is its own repository with the full list as CSV, a 1,000-row sample and a list of services. Between 16 and 26 Dec 2026 each address got one plain GET with no key and answered with a data body. In this run **7,881,313** API endpoints were tested and **6,412,717** passed; **363,870** more answered correctly with zero records and are counted separately, in no pack.
 
 <details open>
-<summary><b>By country (108 packs)</b></summary>
+<summary><b>By country (88 packs)</b></summary>
 
 | Pack | Endpoints | Services | Repository |
 |---|---:|---:|---|
@@ -127,26 +127,6 @@ Each pack is its own repository with the full list as CSV, a 1,000-row sample an
 | Nicaragua API endpoints | 139 | 5 | [130-nicaragua-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/130-nicaragua-apis-for-agents-by-agentpopulation) |
 | Morocco API endpoints | 116 | 4 | [110-morocco-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/110-morocco-apis-for-agents-by-agentpopulation) |
 | Madagascar API endpoints | 100 | 3 | [100-madagascar-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/100-madagascar-apis-for-agents-by-agentpopulation) |
-| Tunisia API endpoints | 93 | 2 | [93-tunisia-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/93-tunisia-apis-for-agents-by-agentpopulation) |
-| Honduras API endpoints | 90 | 4 | [90-honduras-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/90-honduras-apis-for-agents-by-agentpopulation) |
-| Paraguay API endpoints | 50 | 1 | [50-paraguay-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/50-paraguay-apis-for-agents-by-agentpopulation) |
-| Laos API endpoints | 27 | 1 | [27-laos-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/27-laos-apis-for-agents-by-agentpopulation) |
-| Namibia API endpoints | 25 | 1 | [25-namibia-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/25-namibia-apis-for-agents-by-agentpopulation) |
-| Albania API endpoints | 18 | 1 | [18-albania-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/18-albania-apis-for-agents-by-agentpopulation) |
-| New Caledonia API endpoints | 17 | 1 | [17-new-caledonia-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/17-new-caledonia-apis-for-agents-by-agentpopulation) |
-| Mali API endpoints | 9 | 2 | [9-mali-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/9-mali-apis-for-agents-by-agentpopulation) |
-| Iraq API endpoints | 8 | 3 | [8-iraq-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/8-iraq-apis-for-agents-by-agentpopulation) |
-| Ghana API endpoints | 5 | 2 | [5-ghana-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/5-ghana-apis-for-agents-by-agentpopulation) |
-| Ecuador API endpoints | 4 | 1 | [4-ecuador-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4-ecuador-apis-for-agents-by-agentpopulation) |
-| Dominican Republic API endpoints | 4 | 1 | [4-dominican-republic-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4-dominican-republic-apis-for-agents-by-agentpopulation) |
-| Sierra Leone API endpoints | 4 | 1 | [4-sierra-leone-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4-sierra-leone-apis-for-agents-by-agentpopulation) |
-| Guinea API endpoints | 4 | 1 | [4-guinea-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4-guinea-apis-for-agents-by-agentpopulation) |
-| Comoros API endpoints | 4 | 1 | [4-comoros-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4-comoros-apis-for-agents-by-agentpopulation) |
-| Ethiopia API endpoints | 3 | 1 | [3-ethiopia-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/3-ethiopia-apis-for-agents-by-agentpopulation) |
-| Libya API endpoints | 2 | 1 | [2-libya-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/2-libya-apis-for-agents-by-agentpopulation) |
-| Palestine, State of API endpoints | 1 | 1 | [1-palestine-state-of-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/1-palestine-state-of-apis-for-agents-by-agentpopulation) |
-| Nepal API endpoints | 1 | 1 | [1-nepal-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/1-nepal-apis-for-agents-by-agentpopulation) |
-| Monaco API endpoints | 1 | 1 | [1-monaco-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/1-monaco-apis-for-agents-by-agentpopulation) |
 
 </details>
 
