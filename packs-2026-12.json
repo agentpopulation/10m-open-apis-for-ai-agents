@@ -734,6 +734,86 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/17000-trees-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/17000-trees-apis-for-agents-by-agentpopulation",
+   "title": "Trees API endpoints",
+   "endpoints": 17672,
+   "services": 3224
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/17000-energy-power-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/17000-energy-power-apis-for-agents-by-agentpopulation",
+   "title": "Power lines and substations API endpoints",
+   "endpoints": 17557,
+   "services": 2677
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/17000-permits-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/17000-permits-apis-for-agents-by-agentpopulation",
+   "title": "Permits and inspections API endpoints",
+   "endpoints": 17111,
+   "services": 3042
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/16000-pipelines-utilities-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-pipelines-utilities-apis-for-agents-by-agentpopulation",
+   "title": "Utilities API endpoints",
+   "endpoints": 16939,
+   "services": 1706
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/16000-bike-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-bike-apis-for-agents-by-agentpopulation",
+   "title": "Cycling API endpoints",
+   "endpoints": 16343,
+   "services": 2687
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/16000-coast-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-coast-apis-for-agents-by-agentpopulation",
+   "title": "Coast and shoreline API endpoints",
+   "endpoints": 16199,
+   "services": 2270
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/16000-education-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-education-apis-for-agents-by-agentpopulation",
+   "title": "Education API endpoints",
+   "endpoints": 16049,
+   "services": 1384
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/16000-rail-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-rail-apis-for-agents-by-agentpopulation",
+   "title": "Rail API endpoints",
+   "endpoints": 16001,
+   "services": 3269
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/15000-statistics-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/15000-statistics-apis-for-agents-by-agentpopulation",
+   "title": "Statistics API endpoints",
+   "endpoints": 15852,
+   "services": 1738
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/15000-ocean-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/15000-ocean-apis-for-agents-by-agentpopulation",
+   "title": "Ocean and marine API endpoints",
+   "endpoints": 15503,
+   "services": 1688
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/14000-business-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/14000-business-apis-for-agents-by-agentpopulation",
    "title": "Business API endpoints",
