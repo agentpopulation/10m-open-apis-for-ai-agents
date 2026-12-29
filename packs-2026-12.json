@@ -214,6 +214,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/9800-singapore-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9800-singapore-apis-for-agents-by-agentpopulation",
+   "title": "Singapore API endpoints",
+   "endpoints": 9809,
+   "services": 16
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/8900-lithuania-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/8900-lithuania-apis-for-agents-by-agentpopulation",
    "title": "Lithuania API endpoints",
@@ -715,6 +723,30 @@
    "title": "Madagascar API endpoints",
    "endpoints": 100,
    "services": 3
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation",
+   "title": "Boundaries API endpoints",
+   "endpoints": 101690,
+   "services": 11433
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/12000-bridges-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/12000-bridges-apis-for-agents-by-agentpopulation",
+   "title": "Bridges and culverts API endpoints",
+   "endpoints": 12896,
+   "services": 2932
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/11000-street-lights-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/11000-street-lights-apis-for-agents-by-agentpopulation",
+   "title": "Street lights and signals API endpoints",
+   "endpoints": 11892,
+   "services": 2455
   }
  ]
 }
