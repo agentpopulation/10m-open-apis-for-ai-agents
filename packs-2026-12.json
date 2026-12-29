@@ -166,6 +166,30 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/4900-hungary-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-hungary-apis-for-agents-by-agentpopulation",
+   "title": "Hungary API endpoints",
+   "endpoints": 4999,
+   "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4900-peru-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-peru-apis-for-agents-by-agentpopulation",
+   "title": "Peru API endpoints",
+   "endpoints": 4995,
+   "services": 70
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/4400-kenya-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4400-kenya-apis-for-agents-by-agentpopulation",
+   "title": "Kenya API endpoints",
+   "endpoints": 4496,
+   "services": 43
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/3400-suriname-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/3400-suriname-apis-for-agents-by-agentpopulation",
    "title": "Suriname API endpoints",
@@ -326,6 +350,30 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/460-russian-federation-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/460-russian-federation-apis-for-agents-by-agentpopulation",
+   "title": "Russian Federation API endpoints",
+   "endpoints": 462,
+   "services": 4
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/440-bolivia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/440-bolivia-apis-for-agents-by-agentpopulation",
+   "title": "Bolivia API endpoints",
+   "endpoints": 443,
+   "services": 11
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/430-south-korea-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/430-south-korea-apis-for-agents-by-agentpopulation",
+   "title": "South Korea API endpoints",
+   "endpoints": 437,
+   "services": 11
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/430-land-islands-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/430-land-islands-apis-for-agents-by-agentpopulation",
    "title": "Åland Islands API endpoints",
@@ -454,6 +502,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/50-paraguay-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/50-paraguay-apis-for-agents-by-agentpopulation",
+   "title": "Paraguay API endpoints",
+   "endpoints": 50,
+   "services": 1
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/27-laos-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/27-laos-apis-for-agents-by-agentpopulation",
    "title": "Laos API endpoints",
@@ -483,6 +539,14 @@
    "title": "New Caledonia API endpoints",
    "endpoints": 17,
    "services": 1
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/5-ghana-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5-ghana-apis-for-agents-by-agentpopulation",
+   "title": "Ghana API endpoints",
+   "endpoints": 5,
+   "services": 2
   },
   {
    "group": "countries",
