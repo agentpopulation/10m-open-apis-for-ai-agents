@@ -510,6 +510,14 @@
   },
   {
    "group": "countries",
+   "repository": "agentpopulation/930-cyprus-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/930-cyprus-apis-for-agents-by-agentpopulation",
+   "title": "Cyprus API endpoints",
+   "endpoints": 938,
+   "services": 4
+  },
+  {
+   "group": "countries",
    "repository": "agentpopulation/920-venezuela-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/920-venezuela-apis-for-agents-by-agentpopulation",
    "title": "Venezuela API endpoints",
