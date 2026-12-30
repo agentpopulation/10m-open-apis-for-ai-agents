@@ -734,6 +734,14 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/26000-watersheds-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/26000-watersheds-apis-for-agents-by-agentpopulation",
+   "title": "Watersheds API endpoints",
+   "endpoints": 26800,
+   "services": 4336
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/26000-flood-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/26000-flood-apis-for-agents-by-agentpopulation",
    "title": "Flood API endpoints",
