@@ -950,6 +950,30 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/6700-worldmap-harvard-community-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6700-worldmap-harvard-community-apis-for-agents-by-agentpopulation",
+   "title": "WorldMap @ Harvard Community (ArcGIS Online) API endpoints",
+   "endpoints": 6704,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/6600-geospatial-lab-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6600-geospatial-lab-apis-for-agents-by-agentpopulation",
+   "title": "Geospatial Lab (ArcGIS Online) API endpoints",
+   "endpoints": 6695,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/6500-service-scedc-caltech-edu-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6500-service-scedc-caltech-edu-apis-for-agents-by-agentpopulation",
+   "title": "service.scedc.caltech.edu API endpoints",
+   "endpoints": 6528,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/6200-api-scb-se-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/6200-api-scb-se-apis-for-agents-by-agentpopulation",
    "title": "api.scb.se API endpoints",
