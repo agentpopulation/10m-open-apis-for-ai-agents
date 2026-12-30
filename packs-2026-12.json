@@ -950,6 +950,22 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/9500-servicodados-ibge-gov-br-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9500-servicodados-ibge-gov-br-apis-for-agents-by-agentpopulation",
+   "title": "servicodados.ibge.gov.br API endpoints",
+   "endpoints": 9559,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/9100-malegislature-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9100-malegislature-gov-apis-for-agents-by-agentpopulation",
+   "title": "malegislature.gov API endpoints",
+   "endpoints": 9167,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/9100-arcserver2-mccormicktaylor-com-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/9100-arcserver2-mccormicktaylor-com-apis-for-agents-by-agentpopulation",
    "title": "arcserver2.mccormicktaylor.com API endpoints",
