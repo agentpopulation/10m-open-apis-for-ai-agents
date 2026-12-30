@@ -774,6 +774,14 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/69000-transit-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/69000-transit-apis-for-agents-by-agentpopulation",
+   "title": "Transit routes and stops API endpoints",
+   "endpoints": 69872,
+   "services": 6834
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/63000-parcels-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/63000-parcels-apis-for-agents-by-agentpopulation",
    "title": "Land parcels API endpoints",
@@ -1235,6 +1243,38 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/6900-subdivisions-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6900-subdivisions-apis-for-agents-by-agentpopulation",
+   "title": "Subdivisions API endpoints",
+   "endpoints": 6984,
+   "services": 2130
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/6900-pavement-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6900-pavement-apis-for-agents-by-agentpopulation",
+   "title": "Pavement API endpoints",
+   "endpoints": 6983,
+   "services": 1334
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/6600-libraries-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6600-libraries-apis-for-agents-by-agentpopulation",
+   "title": "Libraries API endpoints",
+   "endpoints": 6645,
+   "services": 1341
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/6400-weather-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6400-weather-apis-for-agents-by-agentpopulation",
+   "title": "Weather API endpoints",
+   "endpoints": 6418,
+   "services": 1078
   },
   {
    "group": "topics",
