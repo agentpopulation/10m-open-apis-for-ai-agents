@@ -950,6 +950,86 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/4300-data-cityofchicago-org-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-data-cityofchicago-org-apis-for-agents-by-agentpopulation",
+   "title": "data.cityofchicago.org API endpoints",
+   "endpoints": 4373,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4300-cal-state-la-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-cal-state-la-apis-for-agents-by-agentpopulation",
+   "title": "Cal State LA (ArcGIS Online) API endpoints",
+   "endpoints": 4344,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4300-auspass-edu-au-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-auspass-edu-au-apis-for-agents-by-agentpopulation",
+   "title": "auspass.edu.au API endpoints",
+   "endpoints": 4316,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4200-vhb-maps-online-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4200-vhb-maps-online-apis-for-agents-by-agentpopulation",
+   "title": "VHB Maps Online (ArcGIS Online) API endpoints",
+   "endpoints": 4295,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4200-wcc-sc-egov-usda-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4200-wcc-sc-egov-usda-gov-apis-for-agents-by-agentpopulation",
+   "title": "wcc.sc.egov.usda.gov API endpoints",
+   "endpoints": 4291,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4200-www-dov-vlaanderen-be-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4200-www-dov-vlaanderen-be-apis-for-agents-by-agentpopulation",
+   "title": "www.dov.vlaanderen.be API endpoints",
+   "endpoints": 4274,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4200-georgia-association-of-regional-commissions-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4200-georgia-association-of-regional-commissions-apis-for-agents-by-agentpopulation",
+   "title": "Georgia Association of Regional Commissions (ArcGIS Online) API endpoints",
+   "endpoints": 4241,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4100-mapas2-igac-gov-co-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4100-mapas2-igac-gov-co-apis-for-agents-by-agentpopulation",
+   "title": "mapas2.igac.gov.co API endpoints",
+   "endpoints": 4176,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4100-foursquare-itp-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4100-foursquare-itp-apis-for-agents-by-agentpopulation",
+   "title": "Foursquare ITP (ArcGIS Online) API endpoints",
+   "endpoints": 4166,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4100-analisi-transparenciacatalunya-cat-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4100-analisi-transparenciacatalunya-cat-apis-for-agents-by-agentpopulation",
+   "title": "analisi.transparenciacatalunya.cat API endpoints",
+   "endpoints": 4112,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/4000-jacobs-arcgis-online-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4000-jacobs-arcgis-online-apis-for-agents-by-agentpopulation",
    "title": "Jacobs ArcGIS Online (ArcGIS Online) API endpoints",

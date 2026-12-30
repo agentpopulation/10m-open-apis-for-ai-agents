@@ -1,16 +1,16 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="AgentPopulation: 13M+ open API endpoints for AI agents that passed a keyless data call. 282 packs. agentpopulation.com."></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="AgentPopulation: 13M+ open API endpoints for AI agents that passed a keyless data call. 292 packs. agentpopulation.com."></p>
 
 **13M+ open API endpoints that passed a keyless API call.** The 10 million target is reached.
 
 Progress to the 10M target: `████████████████████` reached
 
-**282 packs:** the first 50 hold **4,362,881** endpoints, each counted once across packs. The 232 new packs (95 countries, 100 topics, 37 services) are cut from the December 2026 run: 79 more packs from the same run (more countries, topics and services) are being published now.
+**292 packs:** the first 50 hold **4,362,881** endpoints, each counted once across packs. The 242 new packs (95 countries, 100 topics, 47 services) are cut from the December 2026 run: 69 more packs from the same run (more countries, topics and services) are being published now.
 
 The largest public GitHub collection of keyless API endpoint addresses that passed a data call that we could find.
 
 > ⭐ **If these packs save you time, please star this repository.** Stars are how other builders find it. Watching the repository tells you when new packs land.
 
-<p align="center"><img src="https://img.shields.io/badge/packs-282-EA580C" alt="packs: 282"> <img src="https://img.shields.io/badge/passed%20a%20keyless%20call-13M%2B-16A34A" alt="passed a keyless call: 13M+"> <img src="https://img.shields.io/badge/countries-95-6366F1" alt="countries: 95"> <img src="https://img.shields.io/badge/licence-CC%20BY%204.0-0284C7" alt="licence: CC BY 4.0"> <a href="https://github.com/agentpopulation/10m-open-apis-for-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/agentpopulation/10m-open-apis-for-ai-agents?style=social" alt="GitHub stars"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/packs-292-EA580C" alt="packs: 292"> <img src="https://img.shields.io/badge/passed%20a%20keyless%20call-13M%2B-16A34A" alt="passed a keyless call: 13M+"> <img src="https://img.shields.io/badge/countries-95-6366F1" alt="countries: 95"> <img src="https://img.shields.io/badge/licence-CC%20BY%204.0-0284C7" alt="licence: CC BY 4.0"> <a href="https://github.com/agentpopulation/10m-open-apis-for-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/agentpopulation/10m-open-apis-for-ai-agents?style=social" alt="GitHub stars"></a></p>
 
 <p align="center">Compiled by <a href="https://agentpopulation.com">AgentPopulation</a> with <a href="https://github.com/agentpopulation/apdesk">AP Desk</a> · <a href="https://x.com/agentpopulation">@agentpopulation</a></p>
 
@@ -26,7 +26,7 @@ Public API endpoints that answered a keyless GET with a data body, published pac
 
 **What is an API endpoint?** An API endpoint is one web address that a program can ask for data, for example the latest reading at one weather station. A single service, such as a national weather agency, can have thousands of endpoints: one per station, city or dataset. These packs count endpoints, not separate services.
 
-## New: 232 packs from the December 2026 run
+## New: 242 packs from the December 2026 run
 
 Each pack is its own repository with the full list as CSV, a 1,000-row sample and a list of services. Between 16 and 26 Dec 2026 each address got one plain GET with no key and answered with a data body. In this run **7,881,313** API endpoints were tested and **6,412,717** passed; **363,870** more answered correctly with zero records and are counted separately, in no pack.
 
@@ -242,7 +242,7 @@ Each pack is its own repository with the full list as CSV, a 1,000-row sample an
 </details>
 
 <details>
-<summary><b>By service (37 packs)</b></summary>
+<summary><b>By service (47 packs)</b></summary>
 
 | Pack | Endpoints | Services | Repository |
 |---|---:|---:|---|
@@ -269,6 +269,16 @@ Each pack is its own repository with the full list as CSV, a 1,000-row sample an
 | data.cityofnewyork.us API endpoints | 10,247 | 1 | [10000-data-cityofnewyork-us-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/10000-data-cityofnewyork-us-apis-for-agents-by-agentpopulation) |
 | erddap.griidc.org API endpoints | 10,244 | 1 | [10000-erddap-griidc-org-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/10000-erddap-griidc-org-apis-for-agents-by-agentpopulation) |
 | URSpatial (ArcGIS Online) API endpoints | 10,096 | 1 | [10000-urspatial-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/10000-urspatial-apis-for-agents-by-agentpopulation) |
+| data.cityofchicago.org API endpoints | 4,373 | 1 | [4300-data-cityofchicago-org-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4300-data-cityofchicago-org-apis-for-agents-by-agentpopulation) |
+| Cal State LA (ArcGIS Online) API endpoints | 4,344 | 1 | [4300-cal-state-la-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4300-cal-state-la-apis-for-agents-by-agentpopulation) |
+| auspass.edu.au API endpoints | 4,316 | 1 | [4300-auspass-edu-au-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4300-auspass-edu-au-apis-for-agents-by-agentpopulation) |
+| VHB Maps Online (ArcGIS Online) API endpoints | 4,295 | 1 | [4200-vhb-maps-online-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4200-vhb-maps-online-apis-for-agents-by-agentpopulation) |
+| wcc.sc.egov.usda.gov API endpoints | 4,291 | 1 | [4200-wcc-sc-egov-usda-gov-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4200-wcc-sc-egov-usda-gov-apis-for-agents-by-agentpopulation) |
+| www.dov.vlaanderen.be API endpoints | 4,274 | 1 | [4200-www-dov-vlaanderen-be-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4200-www-dov-vlaanderen-be-apis-for-agents-by-agentpopulation) |
+| Georgia Association of Regional Commissions (ArcGIS Online) API endpoints | 4,241 | 1 | [4200-georgia-association-of-regional-commissions-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4200-georgia-association-of-regional-commissions-apis-for-agents-by-agentpopulation) |
+| mapas2.igac.gov.co API endpoints | 4,176 | 1 | [4100-mapas2-igac-gov-co-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4100-mapas2-igac-gov-co-apis-for-agents-by-agentpopulation) |
+| Foursquare ITP (ArcGIS Online) API endpoints | 4,166 | 1 | [4100-foursquare-itp-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4100-foursquare-itp-apis-for-agents-by-agentpopulation) |
+| analisi.transparenciacatalunya.cat API endpoints | 4,112 | 1 | [4100-analisi-transparenciacatalunya-cat-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4100-analisi-transparenciacatalunya-cat-apis-for-agents-by-agentpopulation) |
 | Jacobs ArcGIS Online (ArcGIS Online) API endpoints | 4,068 | 1 | [4000-jacobs-arcgis-online-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4000-jacobs-arcgis-online-apis-for-agents-by-agentpopulation) |
 | FAMIS (ArcGIS Online) API endpoints | 4,021 | 1 | [4000-famis-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/4000-famis-apis-for-agents-by-agentpopulation) |
 | Grimstad kommune (ArcGIS Online) API endpoints | 3,954 | 1 | [3900-grimstad-kommune-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/3900-grimstad-kommune-apis-for-agents-by-agentpopulation) |
