@@ -974,6 +974,22 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/4900-datasets-cbs-nl-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-datasets-cbs-nl-apis-for-agents-by-agentpopulation",
+   "title": "datasets.cbs.nl API endpoints",
+   "endpoints": 4952,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-ext-geodata-lokala-visning-lansstyrelsen-se-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-ext-geodata-lokala-visning-lansstyrelsen-se-apis-for-agents-by-agentpopulation",
+   "title": "ext-geodata-lokala-visning.lansstyrelsen.se API endpoints",
+   "endpoints": 4941,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/4900-andmed-stat-ee-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4900-andmed-stat-ee-apis-for-agents-by-agentpopulation",
    "title": "andmed.stat.ee API endpoints",
