@@ -950,6 +950,62 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/4000-jacobs-arcgis-online-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4000-jacobs-arcgis-online-apis-for-agents-by-agentpopulation",
+   "title": "Jacobs ArcGIS Online (ArcGIS Online) API endpoints",
+   "endpoints": 4068,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4000-famis-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4000-famis-apis-for-agents-by-agentpopulation",
+   "title": "FAMIS (ArcGIS Online) API endpoints",
+   "endpoints": 4021,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3900-grimstad-kommune-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3900-grimstad-kommune-apis-for-agents-by-agentpopulation",
+   "title": "Grimstad kommune (ArcGIS Online) API endpoints",
+   "endpoints": 3954,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3900-hydroserver-waterrights-utah-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3900-hydroserver-waterrights-utah-gov-apis-for-agents-by-agentpopulation",
+   "title": "hydroserver.waterrights.utah.gov API endpoints",
+   "endpoints": 3946,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3900-monmouth-county-nj-gis-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3900-monmouth-county-nj-gis-apis-for-agents-by-agentpopulation",
+   "title": "Monmouth County NJ GIS (ArcGIS Online) API endpoints",
+   "endpoints": 3934,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3800-cossppgis-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3800-cossppgis-apis-for-agents-by-agentpopulation",
+   "title": "Cossppgis (ArcGIS Online) API endpoints",
+   "endpoints": 3856,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3800-www-geohost-ch-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3800-www-geohost-ch-apis-for-agents-by-agentpopulation",
+   "title": "www.geohost.ch API endpoints",
+   "endpoints": 3853,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/3700-arendal-kommune-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/3700-arendal-kommune-apis-for-agents-by-agentpopulation",
    "title": "Arendal kommune (ArcGIS Online) API endpoints",
