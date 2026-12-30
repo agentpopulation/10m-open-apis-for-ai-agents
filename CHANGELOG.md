@@ -2,7 +2,7 @@
 
 ## 2026-12-29
 
-- 220 packs added from the December 2026 run (95 countries, 100 topics, 25 services), each in its own repository: 6,412,717 endpoints passed in that run. 91 more packs from that run are being published.
+- 222 packs added from the December 2026 run (95 countries, 100 topics, 27 services), each in its own repository: 6,412,717 endpoints passed in that run. 89 more packs from that run are being published.
 - Totals so far: 7,072,562 passed in earlier runs and 6,412,717 in December 2026. Overlap that may remain between the two is not removed.
 - New banner.
 

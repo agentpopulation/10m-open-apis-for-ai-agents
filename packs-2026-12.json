@@ -950,9 +950,25 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/3600-oregon-arcgis-online-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3600-oregon-arcgis-online-apis-for-agents-by-agentpopulation",
+   "title": "Oregon ArcGIS Online (ArcGIS Online) API endpoints",
+   "endpoints": 3683,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/3600-gis-bransonmo-gov-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/3600-gis-bransonmo-gov-apis-for-agents-by-agentpopulation",
    "title": "gis.bransonmo.gov API endpoints",
+   "endpoints": 3657,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3600-tigerweb-geo-census-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3600-tigerweb-geo-census-gov-apis-for-agents-by-agentpopulation",
+   "title": "tigerweb.geo.census.gov API endpoints",
    "endpoints": 3657,
    "services": 1
   },
