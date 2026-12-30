@@ -766,6 +766,54 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/19000-dadosabertos-camara-leg-br-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-dadosabertos-camara-leg-br-apis-for-agents-by-agentpopulation",
+   "title": "dadosabertos.camara.leg.br API endpoints",
+   "endpoints": 19992,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/19000-www-stat-search-boj-or-jp-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-www-stat-search-boj-or-jp-apis-for-agents-by-agentpopulation",
+   "title": "www.stat-search.boj.or.jp API endpoints",
+   "endpoints": 19786,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/19000-esri-uk-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-esri-uk-apis-for-agents-by-agentpopulation",
+   "title": "Esri UK (ArcGIS Online) API endpoints",
+   "endpoints": 19778,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/19000-geofon-gfz-de-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-geofon-gfz-de-apis-for-agents-by-agentpopulation",
+   "title": "geofon.gfz.de API endpoints",
+   "endpoints": 19747,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/19000-panoramax-openstreetmap-fr-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-panoramax-openstreetmap-fr-apis-for-agents-by-agentpopulation",
+   "title": "panoramax.openstreetmap.fr API endpoints",
+   "endpoints": 19643,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/19000-instantatlas-at-esri-uk-limited-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-instantatlas-at-esri-uk-limited-apis-for-agents-by-agentpopulation",
+   "title": "InstantAtlas at ESRI (UK) Limited (ArcGIS Online) API endpoints",
+   "endpoints": 19158,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/18000-ntnu-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/18000-ntnu-apis-for-agents-by-agentpopulation",
    "title": "NTNU (ArcGIS Online) API endpoints",
@@ -898,6 +946,22 @@
    "url": "https://github.com/agentpopulation/10000-urspatial-apis-for-agents-by-agentpopulation",
    "title": "URSpatial (ArcGIS Online) API endpoints",
    "endpoints": 10096,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3600-gis-bransonmo-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3600-gis-bransonmo-gov-apis-for-agents-by-agentpopulation",
+   "title": "gis.bransonmo.gov API endpoints",
+   "endpoints": 3657,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3500-the-bucket-ministry-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3500-the-bucket-ministry-apis-for-agents-by-agentpopulation",
+   "title": "The Bucket Ministry (ArcGIS Online) API endpoints",
+   "endpoints": 3557,
    "services": 1
   },
   {
