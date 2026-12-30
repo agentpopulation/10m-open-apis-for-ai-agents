@@ -766,6 +766,86 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/18000-ntnu-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/18000-ntnu-apis-for-agents-by-agentpopulation",
+   "title": "NTNU (ArcGIS Online) API endpoints",
+   "endpoints": 18204,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/17000-data-ssb-no-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/17000-data-ssb-no-apis-for-agents-by-agentpopulation",
+   "title": "data.ssb.no API endpoints",
+   "endpoints": 17395,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/17000-infraestructura-de-datos-espaciales-cundinamarca-i-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/17000-infraestructura-de-datos-espaciales-cundinamarca-i-apis-for-agents-by-agentpopulation",
+   "title": "Infraestructura de Datos Espaciales Cundinamarca IDEC (ArcGIS Online) API endpoints",
+   "endpoints": 17153,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/16000-virginia-tech-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-virginia-tech-apis-for-agents-by-agentpopulation",
+   "title": "Virginia Tech (ArcGIS Online) API endpoints",
+   "endpoints": 16932,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/16000-gis-online-at-ucla-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-gis-online-at-ucla-apis-for-agents-by-agentpopulation",
+   "title": "GIS Online at UCLA (ArcGIS Online) API endpoints",
+   "endpoints": 16802,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/16000-geospatial-analysis-lab-gsal-at-usf-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-geospatial-analysis-lab-gsal-at-usf-apis-for-agents-by-agentpopulation",
+   "title": "Geospatial Analysis Lab (GsAL) at USF (ArcGIS Online) API endpoints",
+   "endpoints": 16410,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/16000-panoramax-multimodall-com-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/16000-panoramax-multimodall-com-apis-for-agents-by-agentpopulation",
+   "title": "panoramax.multimodall.com API endpoints",
+   "endpoints": 16134,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/15000-ogc-geo-ide-developpement-durable-gouv-fr-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/15000-ogc-geo-ide-developpement-durable-gouv-fr-apis-for-agents-by-agentpopulation",
+   "title": "ogc.geo-ide.developpement-durable.gouv.fr API endpoints",
+   "endpoints": 15826,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/15000-panoramax-ign-fr-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/15000-panoramax-ign-fr-apis-for-agents-by-agentpopulation",
+   "title": "panoramax.ign.fr API endpoints",
+   "endpoints": 15394,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/13000-uc-davis-continuing-and-professional-education-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/13000-uc-davis-continuing-and-professional-education-apis-for-agents-by-agentpopulation",
+   "title": "UC Davis Continuing and Professional Education (ArcGIS Online) API endpoints",
+   "endpoints": 13080,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/10000-dados-pbh-gov-br-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/10000-dados-pbh-gov-br-apis-for-agents-by-agentpopulation",
    "title": "dados.pbh.gov.br API endpoints",
