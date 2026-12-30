@@ -774,6 +774,14 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/87000-cities-towns-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/87000-cities-towns-apis-for-agents-by-agentpopulation",
+   "title": "Cities and towns API endpoints",
+   "endpoints": 87270,
+   "services": 9416
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/80000-counties-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/80000-counties-apis-for-agents-by-agentpopulation",
    "title": "Counties API endpoints",
@@ -1283,6 +1291,38 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/9300-telecom-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9300-telecom-apis-for-agents-by-agentpopulation",
+   "title": "Telecom and broadband API endpoints",
+   "endpoints": 9385,
+   "services": 1775
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/9300-tax-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9300-tax-apis-for-agents-by-agentpopulation",
+   "title": "Tax districts API endpoints",
+   "endpoints": 9370,
+   "services": 1574
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/9000-waste-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9000-waste-apis-for-agents-by-agentpopulation",
+   "title": "Waste and recycling API endpoints",
+   "endpoints": 9074,
+   "services": 2092
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/8900-water-quality-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8900-water-quality-apis-for-agents-by-agentpopulation",
+   "title": "Water quality API endpoints",
+   "endpoints": 8974,
+   "services": 1767
   },
   {
    "group": "topics",
