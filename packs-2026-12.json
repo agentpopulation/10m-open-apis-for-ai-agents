@@ -725,6 +725,46 @@
    "services": 3
   },
   {
+   "group": "countries",
+   "repository": "agentpopulation/200-honduras-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/200-honduras-apis-for-agents-by-agentpopulation",
+   "title": "Honduras API endpoints",
+   "endpoints": 200,
+   "services": 13
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/180-albania-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/180-albania-apis-for-agents-by-agentpopulation",
+   "title": "Albania API endpoints",
+   "endpoints": 187,
+   "services": 2
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/690-new-caledonia-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/690-new-caledonia-apis-for-agents-by-agentpopulation",
+   "title": "New Caledonia API endpoints",
+   "endpoints": 690,
+   "services": 10
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/280-ecuador-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/280-ecuador-apis-for-agents-by-agentpopulation",
+   "title": "Ecuador API endpoints",
+   "endpoints": 287,
+   "services": 19
+  },
+  {
+   "group": "countries",
+   "repository": "agentpopulation/100-palestine-state-of-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/100-palestine-state-of-apis-for-agents-by-agentpopulation",
+   "title": "Palestine, State of API endpoints",
+   "endpoints": 103,
+   "services": 8
+  },
+  {
    "group": "topics",
    "repository": "agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation",
@@ -1187,6 +1227,38 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/6100-snow-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6100-snow-apis-for-agents-by-agentpopulation",
+   "title": "Snow and ice API endpoints",
+   "endpoints": 6105,
+   "services": 1015
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/6000-land-use-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6000-land-use-apis-for-agents-by-agentpopulation",
+   "title": "Land use API endpoints",
+   "endpoints": 6030,
+   "services": 1328
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/5700-covid-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5700-covid-apis-for-agents-by-agentpopulation",
+   "title": "COVID-19 API endpoints",
+   "endpoints": 5711,
+   "services": 716
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/5500-easements-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5500-easements-apis-for-agents-by-agentpopulation",
+   "title": "Easements and rights of way API endpoints",
+   "endpoints": 5548,
+   "services": 1614
   },
   {
    "group": "topics",
