@@ -950,10 +950,74 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/4700-africa-geoportal-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4700-africa-geoportal-apis-for-agents-by-agentpopulation",
+   "title": "Africa GeoPortal (ArcGIS Online) API endpoints",
+   "endpoints": 4792,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4700-dataverse-harvard-edu-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4700-dataverse-harvard-edu-apis-for-agents-by-agentpopulation",
+   "title": "dataverse.harvard.edu API endpoints",
+   "endpoints": 4731,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4600-bucknell-gis-spatial-thinking-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4600-bucknell-gis-spatial-thinking-apis-for-agents-by-agentpopulation",
+   "title": "Bucknell GIS & Spatial Thinking (ArcGIS Online) API endpoints",
+   "endpoints": 4693,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4600-gis-ecology-wa-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4600-gis-ecology-wa-gov-apis-for-agents-by-agentpopulation",
+   "title": "gis.ecology.wa.gov API endpoints",
+   "endpoints": 4679,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4500-service-ncedc-org-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4500-service-ncedc-org-apis-for-agents-by-agentpopulation",
+   "title": "service.ncedc.org API endpoints",
+   "endpoints": 4508,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4300-uc-davis-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-uc-davis-apis-for-agents-by-agentpopulation",
+   "title": "UC Davis (ArcGIS Online) API endpoints",
+   "endpoints": 4381,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4300-data-ny-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-data-ny-gov-apis-for-agents-by-agentpopulation",
+   "title": "data.ny.gov API endpoints",
+   "endpoints": 4379,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/4300-data-cityofchicago-org-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4300-data-cityofchicago-org-apis-for-agents-by-agentpopulation",
    "title": "data.cityofchicago.org API endpoints",
    "endpoints": 4373,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4300-huggingface-co-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-huggingface-co-apis-for-agents-by-agentpopulation",
+   "title": "huggingface.co API endpoints",
+   "endpoints": 4371,
    "services": 1
   },
   {
@@ -966,10 +1030,26 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/4300-statfin-stat-fi-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-statfin-stat-fi-apis-for-agents-by-agentpopulation",
+   "title": "statfin.stat.fi API endpoints",
+   "endpoints": 4332,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/4300-auspass-edu-au-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4300-auspass-edu-au-apis-for-agents-by-agentpopulation",
    "title": "auspass.edu.au API endpoints",
    "endpoints": 4316,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4300-data-wa-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4300-data-wa-gov-apis-for-agents-by-agentpopulation",
+   "title": "data.wa.gov API endpoints",
+   "endpoints": 4311,
    "services": 1
   },
   {
