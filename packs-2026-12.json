@@ -734,6 +734,38 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/36000-imagery-index-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/36000-imagery-index-apis-for-agents-by-agentpopulation",
+   "title": "Imagery and map index API endpoints",
+   "endpoints": 36489,
+   "services": 3593
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/34000-stormwater-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/34000-stormwater-apis-for-agents-by-agentpopulation",
+   "title": "Stormwater API endpoints",
+   "endpoints": 34367,
+   "services": 3793
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/33000-population-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/33000-population-apis-for-agents-by-agentpopulation",
+   "title": "Population API endpoints",
+   "endpoints": 33243,
+   "services": 2714
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/30000-development-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/30000-development-apis-for-agents-by-agentpopulation",
+   "title": "Development projects API endpoints",
+   "endpoints": 30024,
+   "services": 4419
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/26000-watersheds-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/26000-watersheds-apis-for-agents-by-agentpopulation",
    "title": "Watersheds API endpoints",
@@ -1091,6 +1123,38 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/3700-climate-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3700-climate-apis-for-agents-by-agentpopulation",
+   "title": "Climate API endpoints",
+   "endpoints": 3754,
+   "services": 615
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/3400-tourism-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3400-tourism-apis-for-agents-by-agentpopulation",
+   "title": "Tourism API endpoints",
+   "endpoints": 3406,
+   "services": 719
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/3300-camping-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3300-camping-apis-for-agents-by-agentpopulation",
+   "title": "Camping API endpoints",
+   "endpoints": 3326,
+   "services": 903
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/3200-solar-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3200-solar-apis-for-agents-by-agentpopulation",
+   "title": "Solar energy API endpoints",
+   "endpoints": 3222,
+   "services": 718
   },
   {
    "group": "topics",
