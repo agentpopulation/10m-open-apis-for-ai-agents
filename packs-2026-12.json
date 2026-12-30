@@ -765,12 +765,76 @@
    "services": 8
   },
   {
+   "group": "services",
+   "repository": "agentpopulation/10000-dados-pbh-gov-br-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-dados-pbh-gov-br-apis-for-agents-by-agentpopulation",
+   "title": "dados.pbh.gov.br API endpoints",
+   "endpoints": 10872,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/10000-api-uis-unesco-org-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-api-uis-unesco-org-apis-for-agents-by-agentpopulation",
+   "title": "api.uis.unesco.org API endpoints",
+   "endpoints": 10595,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/10000-the-nature-conservancy-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-the-nature-conservancy-apis-for-agents-by-agentpopulation",
+   "title": "The Nature Conservancy (ArcGIS Online) API endpoints",
+   "endpoints": 10493,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/10000-geoservicos-ibge-gov-br-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-geoservicos-ibge-gov-br-apis-for-agents-by-agentpopulation",
+   "title": "geoservicos.ibge.gov.br API endpoints",
+   "endpoints": 10417,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/10000-data-cityofnewyork-us-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-data-cityofnewyork-us-apis-for-agents-by-agentpopulation",
+   "title": "data.cityofnewyork.us API endpoints",
+   "endpoints": 10247,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/10000-erddap-griidc-org-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-erddap-griidc-org-apis-for-agents-by-agentpopulation",
+   "title": "erddap.griidc.org API endpoints",
+   "endpoints": 10244,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/10000-urspatial-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/10000-urspatial-apis-for-agents-by-agentpopulation",
+   "title": "URSpatial (ArcGIS Online) API endpoints",
+   "endpoints": 10096,
+   "services": 1
+  },
+  {
    "group": "topics",
    "repository": "agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation",
    "title": "Boundaries API endpoints",
    "endpoints": 101690,
    "services": 11433
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/98000-monitoring-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/98000-monitoring-apis-for-agents-by-agentpopulation",
+   "title": "Monitoring stations API endpoints",
+   "endpoints": 98280,
+   "services": 6191
   },
   {
    "group": "topics",
@@ -1291,6 +1355,22 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/9700-airports-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9700-airports-apis-for-agents-by-agentpopulation",
+   "title": "Airports API endpoints",
+   "endpoints": 9741,
+   "services": 2188
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/9600-recreation-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9600-recreation-apis-for-agents-by-agentpopulation",
+   "title": "Recreation API endpoints",
+   "endpoints": 9606,
+   "services": 1922
   },
   {
    "group": "topics",
