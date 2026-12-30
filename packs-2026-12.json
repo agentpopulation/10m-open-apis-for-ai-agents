@@ -734,6 +734,22 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/18000-health-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/18000-health-apis-for-agents-by-agentpopulation",
+   "title": "Health API endpoints",
+   "endpoints": 18907,
+   "services": 2238
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/18000-police-crime-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/18000-police-crime-apis-for-agents-by-agentpopulation",
+   "title": "Police and crime API endpoints",
+   "endpoints": 18471,
+   "services": 2584
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/17000-trees-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/17000-trees-apis-for-agents-by-agentpopulation",
    "title": "Trees API endpoints",
