@@ -950,10 +950,90 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/4900-bonndata-uni-bonn-de-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-bonndata-uni-bonn-de-apis-for-agents-by-agentpopulation",
+   "title": "bonndata.uni-bonn.de API endpoints",
+   "endpoints": 4992,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-data-austintexas-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-data-austintexas-gov-apis-for-agents-by-agentpopulation",
+   "title": "data.austintexas.gov API endpoints",
+   "endpoints": 4987,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-data-gov-sg-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-data-gov-sg-apis-for-agents-by-agentpopulation",
+   "title": "data.gov.sg API endpoints",
+   "endpoints": 4964,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-andmed-stat-ee-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-andmed-stat-ee-apis-for-agents-by-agentpopulation",
+   "title": "andmed.stat.ee API endpoints",
+   "endpoints": 4935,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-data-cdc-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-data-cdc-gov-apis-for-agents-by-agentpopulation",
+   "title": "data.cdc.gov API endpoints",
+   "endpoints": 4916,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4800-arcgis-urban-team-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4800-arcgis-urban-team-apis-for-agents-by-agentpopulation",
+   "title": "ArcGIS Urban Team (ArcGIS Online) API endpoints",
+   "endpoints": 4878,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4800-gis-horrocks-com-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4800-gis-horrocks-com-apis-for-agents-by-agentpopulation",
+   "title": "gis.horrocks.com API endpoints",
+   "endpoints": 4860,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4800-pxweb-stat-si-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4800-pxweb-stat-si-apis-for-agents-by-agentpopulation",
+   "title": "pxweb.stat.si API endpoints",
+   "endpoints": 4837,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/4700-africa-geoportal-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4700-africa-geoportal-apis-for-agents-by-agentpopulation",
    "title": "Africa GeoPortal (ArcGIS Online) API endpoints",
    "endpoints": 4792,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4700-intellisite-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4700-intellisite-apis-for-agents-by-agentpopulation",
+   "title": "Intellisite (ArcGIS Online) API endpoints",
+   "endpoints": 4758,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4700-esploradati-istat-it-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4700-esploradati-istat-it-apis-for-agents-by-agentpopulation",
+   "title": "esploradati.istat.it API endpoints",
+   "endpoints": 4738,
    "services": 1
   },
   {
