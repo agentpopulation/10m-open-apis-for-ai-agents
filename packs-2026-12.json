@@ -774,6 +774,22 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/80000-counties-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/80000-counties-apis-for-agents-by-agentpopulation",
+   "title": "Counties API endpoints",
+   "endpoints": 80629,
+   "services": 7007
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/80000-zoning-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/80000-zoning-apis-for-agents-by-agentpopulation",
+   "title": "Zoning API endpoints",
+   "endpoints": 80031,
+   "services": 8921
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/79000-water-supply-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/79000-water-supply-apis-for-agents-by-agentpopulation",
    "title": "Water supply API endpoints",
@@ -1267,6 +1283,30 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/8700-wind-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8700-wind-apis-for-agents-by-agentpopulation",
+   "title": "Wind energy API endpoints",
+   "endpoints": 8704,
+   "services": 886
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/8300-air-quality-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8300-air-quality-apis-for-agents-by-agentpopulation",
+   "title": "Air quality API endpoints",
+   "endpoints": 8371,
+   "services": 1548
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/8200-fishing-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8200-fishing-apis-for-agents-by-agentpopulation",
+   "title": "Fishing API endpoints",
+   "endpoints": 8248,
+   "services": 1149
   },
   {
    "group": "topics",
