@@ -950,6 +950,62 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/6200-api-scb-se-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6200-api-scb-se-apis-for-agents-by-agentpopulation",
+   "title": "api.scb.se API endpoints",
+   "endpoints": 6270,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/6000-noaa-geoplatform-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6000-noaa-geoplatform-apis-for-agents-by-agentpopulation",
+   "title": "NOAA GeoPlatform (ArcGIS Online) API endpoints",
+   "endpoints": 6022,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/6000-mapas-igac-gov-co-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6000-mapas-igac-gov-co-apis-for-agents-by-agentpopulation",
+   "title": "mapas.igac.gov.co API endpoints",
+   "endpoints": 6000,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5900-www-cartografia-servizirl-it-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5900-www-cartografia-servizirl-it-apis-for-agents-by-agentpopulation",
+   "title": "www.cartografia.servizirl.it API endpoints",
+   "endpoints": 5977,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5600-geoservizi-regione-liguria-it-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5600-geoservizi-regione-liguria-it-apis-for-agents-by-agentpopulation",
+   "title": "geoservizi.regione.liguria.it API endpoints",
+   "endpoints": 5699,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5500-maps-sweco-no-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5500-maps-sweco-no-apis-for-agents-by-agentpopulation",
+   "title": "maps.sweco.no API endpoints",
+   "endpoints": 5582,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5400-uwe-spatial-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5400-uwe-spatial-apis-for-agents-by-agentpopulation",
+   "title": "UWE Spatial (ArcGIS Online) API endpoints",
+   "endpoints": 5478,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/5400-maps-cityofdubuque-org-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/5400-maps-cityofdubuque-org-apis-for-agents-by-agentpopulation",
    "title": "maps.cityofdubuque.org API endpoints",
