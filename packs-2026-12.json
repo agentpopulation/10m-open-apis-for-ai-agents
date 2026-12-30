@@ -734,11 +734,67 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/22000-property-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/22000-property-apis-for-agents-by-agentpopulation",
+   "title": "Property and assessment API endpoints",
+   "endpoints": 22845,
+   "services": 4340
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/22000-elevation-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/22000-elevation-apis-for-agents-by-agentpopulation",
+   "title": "Elevation and contours API endpoints",
+   "endpoints": 22599,
+   "services": 3413
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/22000-traffic-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/22000-traffic-apis-for-agents-by-agentpopulation",
+   "title": "Traffic API endpoints",
+   "endpoints": 22309,
+   "services": 2832
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/21000-employment-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/21000-employment-apis-for-agents-by-agentpopulation",
+   "title": "Employment API endpoints",
+   "endpoints": 21481,
+   "services": 1427
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/21000-housing-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/21000-housing-apis-for-agents-by-agentpopulation",
+   "title": "Housing API endpoints",
+   "endpoints": 21023,
+   "services": 2916
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/19000-habitat-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/19000-habitat-apis-for-agents-by-agentpopulation",
+   "title": "Habitat and species API endpoints",
+   "endpoints": 19415,
+   "services": 2757
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/18000-health-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/18000-health-apis-for-agents-by-agentpopulation",
    "title": "Health API endpoints",
    "endpoints": 18907,
    "services": 2238
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/18000-transport-plans-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/18000-transport-plans-apis-for-agents-by-agentpopulation",
+   "title": "Transport projects API endpoints",
+   "endpoints": 18710,
+   "services": 2235
   },
   {
    "group": "topics",
@@ -963,6 +1019,14 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/2300-boating-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2300-boating-apis-for-agents-by-agentpopulation",
+   "title": "Boating and navigation API endpoints",
+   "endpoints": 2361,
+   "services": 723
   }
  ]
 }
