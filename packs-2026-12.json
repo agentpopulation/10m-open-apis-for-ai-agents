@@ -774,6 +774,14 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/63000-parcels-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/63000-parcels-apis-for-agents-by-agentpopulation",
+   "title": "Land parcels API endpoints",
+   "endpoints": 63446,
+   "services": 8763
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/50000-rivers-streams-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/50000-rivers-streams-apis-for-agents-by-agentpopulation",
    "title": "Rivers and streams API endpoints",
