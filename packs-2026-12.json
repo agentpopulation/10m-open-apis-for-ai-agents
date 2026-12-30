@@ -950,6 +950,30 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/3700-arendal-kommune-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3700-arendal-kommune-apis-for-agents-by-agentpopulation",
+   "title": "Arendal kommune (ArcGIS Online) API endpoints",
+   "endpoints": 3782,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3700-ext-geodata-nationella-visning-lansstyrelsen-se-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3700-ext-geodata-nationella-visning-lansstyrelsen-se-apis-for-agents-by-agentpopulation",
+   "title": "ext-geodata-nationella-visning.lansstyrelsen.se API endpoints",
+   "endpoints": 3781,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/3700-open-canada-ca-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/3700-open-canada-ca-apis-for-agents-by-agentpopulation",
+   "title": "open.canada.ca API endpoints",
+   "endpoints": 3722,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/3600-oregon-arcgis-online-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/3600-oregon-arcgis-online-apis-for-agents-by-agentpopulation",
    "title": "Oregon ArcGIS Online (ArcGIS Online) API endpoints",
