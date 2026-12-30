@@ -734,6 +734,22 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/39000-sewer-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/39000-sewer-apis-for-agents-by-agentpopulation",
+   "title": "Sewer and wastewater API endpoints",
+   "endpoints": 39462,
+   "services": 4084
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/38000-buildings-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/38000-buildings-apis-for-agents-by-agentpopulation",
+   "title": "Buildings API endpoints",
+   "endpoints": 38201,
+   "services": 6038
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/36000-imagery-index-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/36000-imagery-index-apis-for-agents-by-agentpopulation",
    "title": "Imagery and map index API endpoints",
