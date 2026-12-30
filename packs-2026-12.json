@@ -734,6 +734,70 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/26000-flood-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/26000-flood-apis-for-agents-by-agentpopulation",
+   "title": "Flood API endpoints",
+   "endpoints": 26693,
+   "services": 4089
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/26000-income-poverty-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/26000-income-poverty-apis-for-agents-by-agentpopulation",
+   "title": "Income and poverty API endpoints",
+   "endpoints": 26181,
+   "services": 1782
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/26000-fire-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/26000-fire-apis-for-agents-by-agentpopulation",
+   "title": "Fire API endpoints",
+   "endpoints": 26008,
+   "services": 4510
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/25000-lakes-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/25000-lakes-apis-for-agents-by-agentpopulation",
+   "title": "Lakes and ponds API endpoints",
+   "endpoints": 25764,
+   "services": 4205
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/24000-trails-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/24000-trails-apis-for-agents-by-agentpopulation",
+   "title": "Trails API endpoints",
+   "endpoints": 24785,
+   "services": 4464
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/24000-facilities-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/24000-facilities-apis-for-agents-by-agentpopulation",
+   "title": "Public facilities API endpoints",
+   "endpoints": 24207,
+   "services": 4214
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/23000-hazards-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/23000-hazards-apis-for-agents-by-agentpopulation",
+   "title": "Hazards and risk API endpoints",
+   "endpoints": 23764,
+   "services": 3331
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/23000-historic-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/23000-historic-apis-for-agents-by-agentpopulation",
+   "title": "Historic sites API endpoints",
+   "endpoints": 23014,
+   "services": 3875
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/22000-property-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/22000-property-apis-for-agents-by-agentpopulation",
    "title": "Property and assessment API endpoints",
@@ -1019,6 +1083,14 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/2400-tribal-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/2400-tribal-apis-for-agents-by-agentpopulation",
+   "title": "Tribal lands API endpoints",
+   "endpoints": 2412,
+   "services": 575
   },
   {
    "group": "topics",

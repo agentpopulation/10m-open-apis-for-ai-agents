@@ -1,16 +1,16 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="AgentPopulation: 13M+ open API endpoints for AI agents that passed a keyless data call. 178 packs. agentpopulation.com."></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="AgentPopulation: 13M+ open API endpoints for AI agents that passed a keyless data call. 187 packs. agentpopulation.com."></p>
 
 **13M+ open API endpoints that passed a keyless API call.** The 10 million target is reached.
 
 Progress to the 10M target: `████████████████████` reached
 
-**178 packs:** the first 50 hold **4,362,881** endpoints, each counted once across packs. The 128 new packs (90 countries, 38 topics) are cut from the December 2026 run: 183 more packs from the same run (more countries, topics and services) are being published now.
+**187 packs:** the first 50 hold **4,362,881** endpoints, each counted once across packs. The 137 new packs (90 countries, 47 topics) are cut from the December 2026 run: 174 more packs from the same run (more countries, topics and services) are being published now.
 
 The largest public GitHub collection of keyless API endpoint addresses that passed a data call that we could find.
 
 > ⭐ **If these packs save you time, please star this repository.** Stars are how other builders find it. Watching the repository tells you when new packs land.
 
-<p align="center"><img src="https://img.shields.io/badge/packs-178-EA580C" alt="packs: 178"> <img src="https://img.shields.io/badge/passed%20a%20keyless%20call-13M%2B-16A34A" alt="passed a keyless call: 13M+"> <img src="https://img.shields.io/badge/countries-90-6366F1" alt="countries: 90"> <img src="https://img.shields.io/badge/licence-CC%20BY%204.0-0284C7" alt="licence: CC BY 4.0"> <a href="https://github.com/agentpopulation/10m-open-apis-for-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/agentpopulation/10m-open-apis-for-ai-agents?style=social" alt="GitHub stars"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/packs-187-EA580C" alt="packs: 187"> <img src="https://img.shields.io/badge/passed%20a%20keyless%20call-13M%2B-16A34A" alt="passed a keyless call: 13M+"> <img src="https://img.shields.io/badge/countries-90-6366F1" alt="countries: 90"> <img src="https://img.shields.io/badge/licence-CC%20BY%204.0-0284C7" alt="licence: CC BY 4.0"> <a href="https://github.com/agentpopulation/10m-open-apis-for-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/agentpopulation/10m-open-apis-for-ai-agents?style=social" alt="GitHub stars"></a></p>
 
 <p align="center">Compiled by <a href="https://agentpopulation.com">AgentPopulation</a> with <a href="https://github.com/agentpopulation/apdesk">AP Desk</a> · <a href="https://x.com/agentpopulation">@agentpopulation</a></p>
 
@@ -26,7 +26,7 @@ Public API endpoints that answered a keyless GET with a data body, published pac
 
 **What is an API endpoint?** An API endpoint is one web address that a program can ask for data, for example the latest reading at one weather station. A single service, such as a national weather agency, can have thousands of endpoints: one per station, city or dataset. These packs count endpoints, not separate services.
 
-## New: 128 packs from the December 2026 run
+## New: 137 packs from the December 2026 run
 
 Each pack is its own repository with the full list as CSV, a 1,000-row sample and a list of services. Between 16 and 26 Dec 2026 each address got one plain GET with no key and answered with a data body. In this run **7,881,313** API endpoints were tested and **6,412,717** passed; **363,870** more answered correctly with zero records and are counted separately, in no pack.
 
@@ -129,11 +129,19 @@ Each pack is its own repository with the full list as CSV, a 1,000-row sample an
 </details>
 
 <details>
-<summary><b>By topic (38 packs)</b></summary>
+<summary><b>By topic (47 packs)</b></summary>
 
 | Pack | Endpoints | Services | Repository |
 |---|---:|---:|---|
 | Boundaries API endpoints | 101,690 | 11,433 | [100000-boundaries-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/100000-boundaries-apis-for-agents-by-agentpopulation) |
+| Flood API endpoints | 26,693 | 4,089 | [26000-flood-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/26000-flood-apis-for-agents-by-agentpopulation) |
+| Income and poverty API endpoints | 26,181 | 1,782 | [26000-income-poverty-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/26000-income-poverty-apis-for-agents-by-agentpopulation) |
+| Fire API endpoints | 26,008 | 4,510 | [26000-fire-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/26000-fire-apis-for-agents-by-agentpopulation) |
+| Lakes and ponds API endpoints | 25,764 | 4,205 | [25000-lakes-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/25000-lakes-apis-for-agents-by-agentpopulation) |
+| Trails API endpoints | 24,785 | 4,464 | [24000-trails-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/24000-trails-apis-for-agents-by-agentpopulation) |
+| Public facilities API endpoints | 24,207 | 4,214 | [24000-facilities-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/24000-facilities-apis-for-agents-by-agentpopulation) |
+| Hazards and risk API endpoints | 23,764 | 3,331 | [23000-hazards-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/23000-hazards-apis-for-agents-by-agentpopulation) |
+| Historic sites API endpoints | 23,014 | 3,875 | [23000-historic-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/23000-historic-apis-for-agents-by-agentpopulation) |
 | Property and assessment API endpoints | 22,845 | 4,340 | [22000-property-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/22000-property-apis-for-agents-by-agentpopulation) |
 | Elevation and contours API endpoints | 22,599 | 3,413 | [22000-elevation-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/22000-elevation-apis-for-agents-by-agentpopulation) |
 | Traffic API endpoints | 22,309 | 2,832 | [22000-traffic-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/22000-traffic-apis-for-agents-by-agentpopulation) |
@@ -170,6 +178,7 @@ Each pack is its own repository with the full list as CSV, a 1,000-row sample an
 | Food API endpoints | 12,593 | 1,847 | [12000-food-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/12000-food-apis-for-agents-by-agentpopulation) |
 | Elections and voting API endpoints | 12,411 | 1,925 | [12000-elections-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/12000-elections-apis-for-agents-by-agentpopulation) |
 | Street lights and signals API endpoints | 11,892 | 2,455 | [11000-street-lights-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/11000-street-lights-apis-for-agents-by-agentpopulation) |
+| Tribal lands API endpoints | 2,412 | 575 | [2400-tribal-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/2400-tribal-apis-for-agents-by-agentpopulation) |
 | Boating and navigation API endpoints | 2,361 | 723 | [2300-boating-apis-for-agents-by-agentpopulation](https://github.com/agentpopulation/2300-boating-apis-for-agents-by-agentpopulation) |
 
 </details>
