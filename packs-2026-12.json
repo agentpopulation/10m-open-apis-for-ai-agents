@@ -950,6 +950,86 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/9000-gis-sea-ee-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9000-gis-sea-ee-apis-for-agents-by-agentpopulation",
+   "title": "gis.sea.ee API endpoints",
+   "endpoints": 9079,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/8300-www-datos-gov-co-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8300-www-datos-gov-co-apis-for-agents-by-agentpopulation",
+   "title": "www.datos.gov.co API endpoints",
+   "endpoints": 8351,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/8200-hntb-geoshare-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8200-hntb-geoshare-apis-for-agents-by-agentpopulation",
+   "title": "HNTB GeoShare (ArcGIS Online) API endpoints",
+   "endpoints": 8275,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/8000-william-mary-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/8000-william-mary-apis-for-agents-by-agentpopulation",
+   "title": "William & Mary (ArcGIS Online) API endpoints",
+   "endpoints": 8088,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/7800-opendata-maryland-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7800-opendata-maryland-gov-apis-for-agents-by-agentpopulation",
+   "title": "opendata.maryland.gov API endpoints",
+   "endpoints": 7866,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/7600-coclico-avi-deltares-nl-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7600-coclico-avi-deltares-nl-apis-for-agents-by-agentpopulation",
+   "title": "coclico.avi.deltares.nl API endpoints",
+   "endpoints": 7614,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/7500-statutoryinstruments-api-parliament-uk-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7500-statutoryinstruments-api-parliament-uk-apis-for-agents-by-agentpopulation",
+   "title": "statutoryinstruments-api.parliament.uk API endpoints",
+   "endpoints": 7578,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/7200-geoserver-meioambiente-mg-gov-br-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7200-geoserver-meioambiente-mg-gov-br-apis-for-agents-by-agentpopulation",
+   "title": "geoserver.meioambiente.mg.gov.br API endpoints",
+   "endpoints": 7284,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/6900-maps2-dcgis-dc-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6900-maps2-dcgis-dc-gov-apis-for-agents-by-agentpopulation",
+   "title": "maps2.dcgis.dc.gov API endpoints",
+   "endpoints": 6944,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/6800-seisdata-epos-france-fr-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/6800-seisdata-epos-france-fr-apis-for-agents-by-agentpopulation",
+   "title": "seisdata.epos-france.fr API endpoints",
+   "endpoints": 6814,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/6700-worldmap-harvard-community-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/6700-worldmap-harvard-community-apis-for-agents-by-agentpopulation",
    "title": "WorldMap @ Harvard Community (ArcGIS Online) API endpoints",
