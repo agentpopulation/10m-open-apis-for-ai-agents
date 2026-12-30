@@ -950,10 +950,66 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/5400-maps-cityofdubuque-org-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5400-maps-cityofdubuque-org-apis-for-agents-by-agentpopulation",
+   "title": "maps.cityofdubuque.org API endpoints",
+   "endpoints": 5401,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5300-world-wide-fund-for-nature-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5300-world-wide-fund-for-nature-apis-for-agents-by-agentpopulation",
+   "title": "World Wide Fund for Nature (ArcGIS Online) API endpoints",
+   "endpoints": 5314,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5300-national-audubon-society-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5300-national-audubon-society-apis-for-agents-by-agentpopulation",
+   "title": "National Audubon Society (ArcGIS Online) API endpoints",
+   "endpoints": 5306,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5100-wydzia-in-ynierii-l-dowej-i-geodezji-wat-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5100-wydzia-in-ynierii-l-dowej-i-geodezji-wat-apis-for-agents-by-agentpopulation",
+   "title": "Wydział Inżynierii Lądowej i Geodezji WAT (ArcGIS Online) API endpoints",
+   "endpoints": 5107,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/5000-www-scidb-cn-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/5000-www-scidb-cn-apis-for-agents-by-agentpopulation",
+   "title": "www.scidb.cn API endpoints",
+   "endpoints": 5001,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-repo-researchdata-hu-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-repo-researchdata-hu-apis-for-agents-by-agentpopulation",
+   "title": "repo.researchdata.hu API endpoints",
+   "endpoints": 4999,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/4900-bonndata-uni-bonn-de-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/4900-bonndata-uni-bonn-de-apis-for-agents-by-agentpopulation",
    "title": "bonndata.uni-bonn.de API endpoints",
    "endpoints": 4992,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-hdr-arcgis-online-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-hdr-arcgis-online-apis-for-agents-by-agentpopulation",
+   "title": "HDR ArcGIS Online (ArcGIS Online) API endpoints",
+   "endpoints": 4989,
    "services": 1
   },
   {
@@ -994,6 +1050,14 @@
    "url": "https://github.com/agentpopulation/4900-andmed-stat-ee-apis-for-agents-by-agentpopulation",
    "title": "andmed.stat.ee API endpoints",
    "endpoints": 4935,
+   "services": 1
+  },
+  {
+   "group": "services",
+   "repository": "agentpopulation/4900-gis-maricopa-gov-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/4900-gis-maricopa-gov-apis-for-agents-by-agentpopulation",
+   "title": "gis.maricopa.gov API endpoints",
+   "endpoints": 4917,
    "services": 1
   },
   {
