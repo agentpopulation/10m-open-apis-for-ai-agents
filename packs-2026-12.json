@@ -950,6 +950,14 @@
   },
   {
    "group": "services",
+   "repository": "agentpopulation/9100-arcserver2-mccormicktaylor-com-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/9100-arcserver2-mccormicktaylor-com-apis-for-agents-by-agentpopulation",
+   "title": "arcserver2.mccormicktaylor.com API endpoints",
+   "endpoints": 9109,
+   "services": 1
+  },
+  {
+   "group": "services",
    "repository": "agentpopulation/9000-gis-sea-ee-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/9000-gis-sea-ee-apis-for-agents-by-agentpopulation",
    "title": "gis.sea.ee API endpoints",
