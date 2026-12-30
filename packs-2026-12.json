@@ -774,6 +774,30 @@
   },
   {
    "group": "topics",
+   "repository": "agentpopulation/79000-water-supply-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/79000-water-supply-apis-for-agents-by-agentpopulation",
+   "title": "Water supply API endpoints",
+   "endpoints": 79242,
+   "services": 7972
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/74000-roads-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/74000-roads-apis-for-agents-by-agentpopulation",
+   "title": "Roads API endpoints",
+   "endpoints": 74691,
+   "services": 8501
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/73000-districts-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/73000-districts-apis-for-agents-by-agentpopulation",
+   "title": "Districts API endpoints",
+   "endpoints": 73170,
+   "services": 7440
+  },
+  {
+   "group": "topics",
    "repository": "agentpopulation/69000-transit-apis-for-agents-by-agentpopulation",
    "url": "https://github.com/agentpopulation/69000-transit-apis-for-agents-by-agentpopulation",
    "title": "Transit routes and stops API endpoints",
@@ -1243,6 +1267,54 @@
    "title": "Street lights and signals API endpoints",
    "endpoints": 11892,
    "services": 2455
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/7900-geology-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7900-geology-apis-for-agents-by-agentpopulation",
+   "title": "Geology API endpoints",
+   "endpoints": 7973,
+   "services": 943
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/7900-land-cover-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7900-land-cover-apis-for-agents-by-agentpopulation",
+   "title": "Land cover and vegetation API endpoints",
+   "endpoints": 7935,
+   "services": 1758
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/7700-mining-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7700-mining-apis-for-agents-by-agentpopulation",
+   "title": "Mining and minerals API endpoints",
+   "endpoints": 7791,
+   "services": 1267
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/7400-soils-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7400-soils-apis-for-agents-by-agentpopulation",
+   "title": "Soils API endpoints",
+   "endpoints": 7490,
+   "services": 1937
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/7300-hydrography-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7300-hydrography-apis-for-agents-by-agentpopulation",
+   "title": "Hydrography API endpoints",
+   "endpoints": 7331,
+   "services": 1456
+  },
+  {
+   "group": "topics",
+   "repository": "agentpopulation/7100-signs-apis-for-agents-by-agentpopulation",
+   "url": "https://github.com/agentpopulation/7100-signs-apis-for-agents-by-agentpopulation",
+   "title": "Signs API endpoints",
+   "endpoints": 7199,
+   "services": 1791
   },
   {
    "group": "topics",
