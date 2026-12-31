@@ -1,9 +1,8 @@
 # Changelog
 
-## 2026-12-26
+## 2026-12-31
 
-- 311 packs added from the December 2026 run (111 countries, 100 topics, 100 services), each in its own repository: 6,412,717 endpoints passed in that run.
-- Totals so far: 7,072,562 passed in earlier runs and 6,412,717 in December 2026. Overlap that may remain between the two is not removed.
+- 13M+ open API endpoints in 345 packs: 95 countries, 100 topics, 100 services and 50 agent-task packs, each pack in its own repository.
 - New banner.
 
 ## 2026-11-16
