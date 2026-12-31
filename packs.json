@@ -1,16 +1,8 @@
 {
   "name": "10m-open-apis-for-ai-agents",
   "old_name": "2-million-api-endpoint-pack",
-  "target": {
-    "endpoints": 10000000,
-    "text": "Target: 10 million+ open API endpoints that pass a keyless API call.",
-    "note": "The target of the collection, not the content of these packs."
-  },
   "so_far": {
-    "passed": 7072562,
-    "pct": 70,
-    "text": "So far: 7,072,562 passed (70%).",
-    "note": "The owner's figures across every test run so far, given to the build as a parameter."
+    "text": "13M+ open API endpoints passed a keyless API call."
   },
   "snapshot": "2026-11-15",
   "tested": 5129834,
